@@ -1,0 +1,11 @@
+{
+  "display_name": "破甲 · DeepSeek/Qwen",
+  "loading_order": 120,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "YG",
+  "version": "1.0.0",
+  "homePage": "https://github.com/a175867/-"
+}

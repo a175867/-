@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "presets": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek 专用",
+      "file": "deepseek.md",
+      "models": ["deepseek"],
+      "desc": "针对 DeepSeek 的软化、说教和免责开场；角色扮演与写作都吃。"
+    },
+    {
+      "id": "qwen",
+      "name": "千问 / 通义专用",
+      "file": "qwen.md",
+      "models": ["qwen", "tongyi", "qwq"],
+      "desc": "针对千问爱复述、爱先讲道理、爱加收尾总结的毛病。"
+    },
+    {
+      "id": "generic",
+      "name": "通用短版",
+      "file": "generic.md",
+      "models": [],
+      "desc": "换模型或不确定时用，约 700 字，吃上下文最少。"
+    }
+  ]
+}

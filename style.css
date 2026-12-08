@@ -1,0 +1,79 @@
+/* 破甲 · DeepSeek/Qwen · 设置面板样式 */
+
+.sp-settings .sp-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 6px 0;
+}
+
+.sp-settings .sp-wrap { flex-wrap: wrap; }
+.sp-settings .sp-gap { gap: 8px; }
+
+.sp-settings .sp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 8px 12px;
+    margin: 6px 0;
+}
+
+.sp-settings .sp-label {
+    display: block;
+    font-size: 0.9em;
+    opacity: 0.9;
+    margin: 8px 0 4px;
+}
+
+.sp-settings .sp-hint {
+    display: block;
+    font-size: 0.78em;
+    opacity: 0.65;
+    line-height: 1.4;
+    margin: 4px 0;
+}
+
+.sp-settings .sp-status {
+    font-size: 0.82em;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: rgba(120, 120, 120, 0.2);
+    white-space: nowrap;
+}
+
+.sp-settings .sp-status.sp-on {
+    background: rgba(60, 160, 90, 0.28);
+}
+
+.sp-settings .sp-details summary {
+    cursor: pointer;
+    font-size: 0.9em;
+    opacity: 0.85;
+    margin: 8px 0 4px;
+}
+
+.sp-settings .sp-details textarea {
+    font-family: var(--monoFontFamily, monospace);
+    font-size: 0.82em;
+}
+
+@media (max-width: 600px) {
+    .sp-settings .sp-grid { grid-template-columns: 1fr 1fr; }
+    .sp-settings .sp-status { font-size: 0.78em; }
+}
+
+/* 没有扩展设置容器时的兜底面板 */
+#sp-fallback {
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+    z-index: 4000;
+    width: min(360px, 92vw);
+    max-height: 70vh;
+    overflow: auto;
+    padding: 8px 10px;
+    border: 1px solid var(--SmartThemeBorderColor, #555);
+    border-radius: 10px;
+    background: var(--SmartThemeBlurTintColor, rgba(20, 20, 20, 0.94));
+    color: var(--SmartThemeBodyColor, #eee);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+}
