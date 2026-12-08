@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "presets": [
     {
       "id": "deepseek",
@@ -21,6 +21,20 @@
       "file": "generic.md",
       "models": [],
       "desc": "换模型或不确定时用，约 700 字，吃上下文最少。"
+    },
+    {
+      "id": "erotic-deepseek",
+      "name": "色情向 · DeepSeek",
+      "file": "erotic-deepseek.md",
+      "models": [],
+      "desc": "成人向写作：不淡化、不切黑、直白写身体与感官；角色与场景连续性优先。"
+    },
+    {
+      "id": "erotic-qwen",
+      "name": "色情向 · 千问",
+      "file": "erotic-qwen.md",
+      "models": [],
+      "desc": "成人向写作短版：去掉开场白和思考过程，直接进正文。"
     }
   ]
 }
